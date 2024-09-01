@@ -1,4 +1,3 @@
----
 
 **Pé De Fruta Pão Wiki**  
 © 2024 Lucas dos Santos Marques | Todos os direitos reservados.  
